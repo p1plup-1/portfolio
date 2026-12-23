@@ -1,6 +1,6 @@
 {
  "url": "index.html",
- "at": "2026-12-23T06:49:13.407Z",
+ "at": "2026-12-23T08:34:57.736Z",
  "allow": [],
  "viewports": [
   {
@@ -9,7 +9,7 @@
    "load": "load",
    "screens": 2,
    "filled": [
-    0.56,
+    0.57,
     0.71
    ],
    "motion": {
@@ -43,9 +43,9 @@
      "uiPictures": 0,
      "pictureSamples": [
       "modular-power-grid.jpg",
+      "interactive-lighting-tile.jpg",
       "nas-for-logitech.jpg",
-      "ruins.jpg",
-      "interactive-lighting-pcb.png"
+      "ruins-tile.jpg"
      ],
      "blendText": 0,
      "sideScrollers": 0,
@@ -292,7 +292,7 @@
       "left": 24,
       "right": 24,
       "textLeft": 24,
-      "textRight": 287,
+      "textRight": 184,
       "fullBleed": false,
       "footer": true,
       "hero": true,
@@ -343,9 +343,9 @@
    "load": "load",
    "screens": 3,
    "filled": [
-    0.56,
-    0.42,
-    0.5
+    0.54,
+    0.49,
+    0.43
    ],
    "motion": {
     "elements": 0,
@@ -361,8 +361,8 @@
      "h": 1024
     },
     "page": {
-     "height": 2119,
-     "screens": 2.1,
+     "height": 2093,
+     "screens": 2,
      "words": 76,
      "img": 4,
      "video": 0,
@@ -378,9 +378,9 @@
      "uiPictures": 0,
      "pictureSamples": [
       "modular-power-grid.jpg",
+      "interactive-lighting-tile.jpg",
       "nas-for-logitech.jpg",
-      "ruins.jpg",
-      "interactive-lighting-pcb.png"
+      "ruins-tile.jpg"
      ],
      "blendText": 0,
      "sideScrollers": 0,
@@ -601,7 +601,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 2119,
+    "pageH": 2093,
     "margins": {
      "left": 24,
      "right": 24
@@ -630,7 +630,7 @@
       "sel": "section#work.work",
       "tag": "section",
       "top": 251,
-      "height": 1767,
+      "height": 1741,
       "words": 45,
       "media": 4,
       "middle": 24,
@@ -638,7 +638,7 @@
       "left": 24,
       "right": 24,
       "textLeft": 24,
-      "textRight": 98,
+      "textRight": 158,
       "fullBleed": false,
       "footer": true,
       "hero": true,
@@ -680,7 +680,7 @@
    "screens": 5,
    "filled": [
     0.63,
-    0.79,
+    0.76,
     0.64,
     0.47,
     0.54
@@ -716,9 +716,9 @@
      "uiPictures": 0,
      "pictureSamples": [
       "modular-power-grid.jpg",
+      "interactive-lighting-tile.jpg",
       "nas-for-logitech.jpg",
-      "ruins.jpg",
-      "interactive-lighting-pcb.png"
+      "ruins-tile.jpg"
      ],
      "blendText": 0,
      "sideScrollers": 0,
@@ -979,6 +979,25 @@
       "sel": "a.tile.is-in",
       "tag": "a",
       "top": 745,
+      "height": 320,
+      "words": 5,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 166,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "a.tile.is-in",
+      "tag": "a",
+      "top": 1105,
       "height": 295,
       "words": 5,
       "media": 1,
@@ -997,7 +1016,7 @@
      {
       "sel": "a.tile.is-in",
       "tag": "a",
-      "top": 1080,
+      "top": 1441,
       "height": 295,
       "words": 3,
       "media": 1,
@@ -1007,25 +1026,6 @@
       "right": 16,
       "textLeft": 16,
       "textRight": 203,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 1416,
-      "height": 320,
-      "words": 5,
-      "media": 1,
-      "middle": 0,
-      "heading": null,
-      "left": 16,
-      "right": 16,
-      "textLeft": 16,
-      "textRight": 166,
       "fullBleed": false,
       "footer": false,
       "hero": false,

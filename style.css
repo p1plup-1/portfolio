@@ -1,43 +1,39 @@
 /* Edward Xu — portfolio
-   Direction: "The name as a monument" (tasteskill, seed 1257320117), applied as a restyle:
-   type, colour and components from the sheet, layout kept.
-   Type: Anton (display, the name and titles) + Work Sans (text). Colour: black on white,
-   the one action filled in black, a black footer. */
+   Style modelled on heinrichzaunschirm.com: a pale grey header band with the name in thin,
+   spaced capitals and a centred nav; a quiet centred hello; a three-column grid of 7:5 pictures
+   whose titles appear over the picture on hover; heavy black headings over thin body text.
+   Their face (Neue Haas Unica) is an Adobe font, so Inter stands in at the same weights. */
 
 :root {
-  /* colour: black on white, no hue */
+  /* colour */
   --bg: #ffffff;
-  --surface: #f2f2f2;
-  --ink: #0a0a0a;
-  --muted: #5c5c5c; /* 6.7:1 on white, 6.1:1 on --surface */
-  --accent: #0a0a0a;
-  --accent-press: #333333;
-  --accent-ink: #ffffff;
-  --field: #000000;
-  --field-ink: #ffffff;
-  --field-muted: #a3a3a3;
+  --band: #f7f7f7;
+  --black: #020202;
+  --ink: #292a2c;
+  --muted: #727272;
+  --empty: #ededed;
+  --line: #e2e2e2;
+  --veil: rgba(41, 42, 44, 0.45);
 
-  /* type: five sizes */
-  --font-display: "Anton", "Arial Narrow", Impact, sans-serif;
-  --font-text: "Work Sans", "Helvetica Neue", Arial, sans-serif;
-  --step-small: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
-  --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
-  --step-lead: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
-  --step-head: clamp(2.5rem, 1.2rem + 5vw, 5.5rem);
-  --step-name: clamp(2rem, 1.4rem + 2vw, 3rem);
+  /* type */
+  --font: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --size-small: 15px;
+  --size-body: 18px;
+  --size-name: 23px;
+  --size-sub: 20px;
+  --size-head: 32px;
+  --size-title: clamp(36px, 2rem + 1.6vw, 53px);
 
   /* frame */
-  --margin: 24px;
-  --gap: 24px;
+  --margin: 20px;
+  --gap: 30px;
   --column: 1000px;
-  --section: 128px;
+  --section: 120px;
 
   /* motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
-  --t-press: 140ms;
-  --t-hover: 180ms;
 }
 
 * {
@@ -47,9 +43,9 @@
 }
 
 body {
-  font-family: var(--font-text);
-  font-weight: 400;
-  font-size: var(--step-body);
+  font-family: var(--font);
+  font-weight: 300;
+  font-size: var(--size-body);
   line-height: 1.5;
   background: var(--bg);
   color: var(--ink);
@@ -65,147 +61,138 @@ img {
   max-width: 100%;
 }
 
+strong {
+  font-weight: 600;
+}
+
 :focus-visible {
-  outline: 3px solid var(--accent);
+  outline: 2px solid var(--black);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--black);
+  color: #fff;
 }
 
-/* One link treatment: an underline that thickens on hover. */
-.link,
+/* One link treatment: a light grey underline that turns black on hover. */
+.site-nav a,
+.project-nav a,
+.hello-link,
+.footer-links a,
 .entry a,
-.project-figure a {
+.link {
   text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-  transition: text-decoration-thickness var(--t-hover) var(--ease-out);
-}
-
-.link:hover,
-.entry a:hover {
-  text-decoration-thickness: 3px;
-}
-
-/* The one action */
-.button {
-  display: inline-flex;
-  align-items: center;
-  min-height: 48px;
-  padding: 0 24px;
-  background: var(--accent);
-  color: var(--accent-ink);
-  font-weight: 600;
-  font-size: var(--step-body);
-  white-space: nowrap;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--line);
+  text-underline-offset: 0.35em;
   transition:
-    background-color var(--t-hover) var(--ease-out),
-    transform var(--t-press) var(--ease-out);
+    color 200ms linear,
+    text-decoration-color 200ms linear;
 }
 
-.button:hover {
-  background: var(--accent-press);
+.site-nav a:hover,
+.site-nav a[aria-current="page"],
+.project-nav a:hover,
+.hello-link:hover,
+.footer-links a:hover,
+.entry a:hover,
+.link:hover {
+  color: var(--black);
+  text-decoration-color: var(--black);
 }
 
-.button:active {
-  transform: scale(0.97);
-}
-
-/* Header: the name on the left, navigation on the right, one row */
+/* Header: a pale band, the name centred in thin spaced capitals, the nav beneath */
 
 .site-header {
   display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  gap: 12px 24px;
-  padding: 24px var(--margin) 0;
+  justify-content: center;
+  gap: 14px;
+  min-height: 180px;
+  padding: 24px var(--margin);
+  background: var(--band);
+  text-align: center;
+}
+
+.wordmark {
+  font-size: var(--size-name);
+  font-weight: 200;
+  line-height: 1;
+  letter-spacing: 0.104em;
+  text-transform: uppercase;
+  color: var(--black);
 }
 
 .site-nav {
   display: flex;
-  justify-content: flex-end;
-  gap: 32px;
-  font-size: var(--step-small);
-  font-weight: 600;
+  justify-content: center;
+  gap: 90px;
+  font-size: var(--size-small);
+  font-weight: 200;
 }
 
 .site-nav a {
-  padding: 6px 0;
   color: var(--muted);
-  border-bottom: 2px solid transparent;
-  transition:
-    color var(--t-hover) var(--ease-out),
-    border-color var(--t-hover) var(--ease-out);
 }
 
-.site-nav a:hover,
-.site-nav a[aria-current="page"] {
-  color: var(--ink);
-  border-color: var(--ink);
-}
-
-.wordmark {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-name);
-  line-height: 1;
-  letter-spacing: 0.01em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  color: var(--ink);
-}
-
-.wordmark a {
-  display: block;
-}
-
-/* Intro under the name */
+/* Hello: one centred paragraph in the white below the band */
 
 .hello {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  gap: 32px;
-  padding: 40px var(--margin) 56px;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 114px var(--margin);
+  text-align: center;
 }
 
 .hello p {
-  max-width: 36ch;
-  font-size: var(--step-lead);
-  line-height: 1.35;
+  max-width: 440px;
+  font-weight: 200;
+  line-height: 1.5;
+  color: var(--black);
 }
 
-/* Work grid */
+.hello strong {
+  font-weight: 600;
+}
+
+.hello-link {
+  font-size: var(--size-small);
+  font-weight: 200;
+  color: var(--muted);
+}
+
+/* Work grid: three columns of 7:5 pictures, titles over the picture on hover */
 
 .work {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 48px var(--gap);
+  gap: var(--gap);
   padding: 0 var(--margin) var(--section);
 }
 
+/* The heading stays for screen readers; the grid speaks for itself on screen. */
 .work-title {
-  grid-column: 1 / -1;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-lead);
-  line-height: 1;
-  text-transform: uppercase;
+  position: absolute;
+  width: 1px;
+  height: 1px; /* taste-skill-ignore: visually hidden heading, not a rule */
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .tile {
+  position: relative;
   display: block;
 }
 
 .tile-media {
   aspect-ratio: 7 / 5;
   overflow: hidden;
-  background: var(--surface);
+  background: var(--band);
 }
 
 .tile-media img {
@@ -213,95 +200,119 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 600ms var(--ease-out);
 }
-
-.tile-media:empty {
-  background: #e6e6e6;
-}
-
-/* A project still waiting for pictures: its name moves into the empty frame, set in the display face. */
-.tile:has(.tile-media:empty) {
-  position: relative;
-}
-
-.tile:has(.tile-media:empty) .tile-meta {
-  position: absolute;
-  inset: auto 0 0;
-  flex-direction: column;
-  align-items: flex-start;
-  padding: 20px;
-}
-
-.tile:has(.tile-media:empty) .tile-meta strong {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-lead);
-  line-height: 0.9;
-  text-transform: uppercase;
-}
-
 
 .tile-meta {
+  position: absolute;
+  inset: 0;
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 4px 12px;
-  padding-top: 14px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 40px;
+  text-align: center;
+  color: #fff;
+  background: var(--veil);
+  opacity: 0;
+  transition: opacity 300ms linear;
+}
+
+.tile-meta strong,
+.tile-meta span {
+  transform: translateY(14px);
+  transition: transform 300ms var(--ease-out);
 }
 
 .tile-meta strong {
-  font-weight: 600;
-  font-size: var(--step-body);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-decoration-color: transparent;
-  text-underline-offset: 0.2em;
-  transition: text-decoration-color var(--t-hover) var(--ease-out);
+  font-size: 28px;
+  font-weight: 900;
+  line-height: 1.5;
+  text-transform: uppercase;
 }
 
 .tile-meta span {
-  font-size: var(--step-small);
-  color: var(--muted);
+  font-weight: 200;
+}
+
+.tile:hover .tile-meta,
+.tile:focus-visible .tile-meta {
+  opacity: 1;
 }
 
 .tile:hover .tile-meta strong,
-.tile:focus-visible .tile-meta strong {
-  text-decoration-color: currentColor;
+.tile:hover .tile-meta span,
+.tile:focus-visible .tile-meta strong,
+.tile:focus-visible .tile-meta span {
+  transform: none;
 }
 
-@media (hover: hover) {
-  .tile:hover .tile-media img {
-    transform: scale(1.04);
+/* A project still waiting for pictures shows its name in the empty frame. */
+.tile-media:empty {
+  background: var(--empty);
+}
+
+.tile:has(.tile-media:empty) .tile-meta {
+  opacity: 1;
+  color: var(--muted);
+  background: none;
+}
+
+.tile:has(.tile-media:empty) .tile-meta strong,
+.tile:has(.tile-media:empty) .tile-meta span {
+  transform: none;
+}
+
+.tile:has(.tile-media:empty) .tile-meta strong {
+  font-size: 22px;
+}
+
+/* Touch screens have no hover: the title sits under the picture. */
+@media (hover: none) {
+  .tile:not(:has(.tile-media:empty)) .tile-meta {
+    position: static;
+    padding: 14px 0 0;
+    color: var(--black);
+    background: none;
+    opacity: 1;
+  }
+
+  .tile:not(:has(.tile-media:empty)) .tile-meta strong,
+  .tile:not(:has(.tile-media:empty)) .tile-meta span {
+    transform: none;
+  }
+
+  .tile:not(:has(.tile-media:empty)) .tile-meta strong {
+    font-size: var(--size-small);
+    line-height: 1.4;
+  }
+
+  .tile-meta span {
+    font-size: var(--size-small);
   }
 }
 
-.tile:active .tile-media {
-  transform: scale(0.985);
-  transition: transform var(--t-press) var(--ease-out);
-}
-
-/* About: one 1000px column, a 300px side column for headings and labels */
+/* About: portrait left, text right, lists below */
 
 .about {
-  max-width: var(--column);
-  margin: 0 auto;
   padding: 64px var(--margin) var(--section);
 }
 
 .about-intro {
   display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 64px;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
   align-items: start;
 }
 
 .about-portrait {
-  aspect-ratio: 1 / 0.92;
-  background: var(--surface);
+  width: min(100%, 453px);
+  aspect-ratio: 1;
+  margin-top: 20px;
+  background: var(--band);
 }
 
 .about-portrait:empty {
+  background: var(--empty);
   display: flex;
   align-items: flex-end;
   padding: 20px;
@@ -309,34 +320,32 @@ img {
 
 .about-portrait:empty::after {
   content: "Portrait coming";
-  font-size: var(--step-small);
+  font-size: var(--size-small);
+  font-weight: 200;
   color: var(--muted);
 }
 
+.about-text {
+  max-width: 450px;
+}
+
 .about-text h1 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-head);
-  line-height: 0.9;
-  text-transform: uppercase;
+  font-size: var(--size-head);
+  font-weight: 900;
+  line-height: 1.25;
+  color: var(--ink);
 }
 
 .about-text p {
-  margin-top: 16px;
-  max-width: 60ch;
-}
-
-.about-text h1 + p {
-  margin-top: 28px;
-  font-size: var(--step-lead);
-  line-height: 1.35;
+  margin-top: 18px;
+  font-weight: 200;
 }
 
 .about-photos {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin-top: 48px;
+  gap: 20px;
+  margin-top: 46px;
 }
 
 /* The photo row is held for pictures; until they exist it takes no space. */
@@ -346,50 +355,50 @@ img {
 
 .about-photo {
   aspect-ratio: 3 / 2;
-  background: var(--surface);
+  background: var(--band);
 }
 
 .about-list {
   display: grid;
-  grid-template-columns: 300px 1fr;
-  column-gap: 64px;
+  grid-template-columns: 1fr 1fr;
+  column-gap: var(--gap);
   margin-top: 96px;
 }
 
 .about-list h2 {
   grid-row: 1 / span 20;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-lead);
-  line-height: 1;
-  text-transform: uppercase;
+  font-size: var(--size-head);
+  font-weight: 900;
+  line-height: 1.25;
 }
 
 .entry {
   grid-column: 2;
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 130px 1fr;
   gap: 16px;
+  max-width: 560px;
 }
 
 .entry + .entry {
-  margin-top: 28px;
+  margin-top: 22px;
 }
 
 .entry-side {
-  font-size: var(--step-small);
   font-weight: 600;
-  padding-top: 0.2em;
 }
 
 .entry h3 {
-  font-size: var(--step-body);
+  font-size: var(--size-body);
   font-weight: 600;
 }
 
 .entry-detail {
-  font-size: var(--step-small);
-  color: var(--muted);
+  font-weight: 200;
+}
+
+.entry a {
+  overflow-wrap: anywhere;
 }
 
 /* Project page */
@@ -404,9 +413,9 @@ img {
   margin-inline: auto;
 }
 
-/* Full-bleed, cropped so the title band below it is on the first screen. */
+/* Full-bleed picture at the top. */
 .project-hero {
-  background: var(--hero-bg, var(--surface));
+  background: var(--hero-bg, var(--band));
 }
 
 .project-hero img {
@@ -426,55 +435,48 @@ img {
   justify-content: space-between;
   align-items: flex-start;
   gap: 32px;
-  margin-top: 36px;
+  margin-top: 64px;
 }
 
 .project-hero-empty:empty + .project-head {
-  margin-top: 28px;
+  margin-top: 40px;
 }
 
 .project-head h1 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-head);
-  line-height: 0.9;
+  font-size: var(--size-title);
+  font-weight: 900;
+  line-height: 1.15;
   text-transform: uppercase;
+  color: var(--ink);
 }
 
 .project-lede {
-  margin-top: 16px;
-  font-size: var(--step-lead);
-  line-height: 1.35;
+  margin-top: 6px;
+  font-size: var(--size-sub);
+  font-weight: 300;
+  color: var(--muted);
 }
 
-/* Wayfinding on project pages: the name and the three destinations, top-right of the title band. */
+/* Wayfinding on project pages: the name and the three destinations, in the header's style. */
 .project-nav {
   display: flex;
   flex: none;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 4px 24px;
-  padding-top: 8px;
-  font-size: var(--step-small);
-  font-weight: 600;
+  gap: 4px 32px;
+  padding-top: 14px;
+  font-size: var(--size-small);
+  font-weight: 200;
 }
 
 .project-nav a {
-  padding: 6px 0;
   color: var(--muted);
-  border-bottom: 2px solid transparent;
-  transition:
-    color var(--t-hover) var(--ease-out),
-    border-color var(--t-hover) var(--ease-out);
-}
-
-.project-nav a:hover {
-  color: var(--ink);
-  border-color: var(--ink);
 }
 
 .project-nav .project-nav-name {
-  color: var(--ink);
+  color: var(--black);
+  letter-spacing: 0.104em;
+  text-transform: uppercase;
 }
 
 .project-section {
@@ -494,35 +496,33 @@ img {
   display: none;
 }
 
-/* Section text: heading in the side column, text beside it */
+/* Section text: heading above, thin text below */
 .project-text {
   display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 16px 64px;
+  gap: 16px;
 }
 
 .project-text h2 {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-lead);
-  line-height: 1;
-  text-transform: uppercase;
+  font-size: var(--size-head);
+  font-weight: 900;
+  line-height: 1.25;
 }
 
 .project-text p {
-  max-width: 60ch;
+  max-width: 62ch;
+  font-weight: 200;
 }
 
 .project-media {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 20px;
   margin-top: 40px;
 }
 
 .project-slot {
   aspect-ratio: 3 / 2;
-  background: var(--surface);
+  background: var(--band);
 }
 
 .project-slot-wide {
@@ -554,44 +554,26 @@ img {
 
 .project-figure figcaption {
   margin-top: 12px;
-  font-size: var(--step-small);
+  font-size: var(--size-small);
+  font-weight: 200;
   color: var(--muted);
 }
 
-/* Footer: inverse ground, the contact links */
+/* Footer: quiet and centred, like the header */
 
 .site-footer {
-  display: flex;
-  flex-direction: column;
-  padding: 40px var(--margin);
-  background: var(--field);
-  color: var(--field-ink);
+  padding: 80px var(--margin) 40px;
 }
 
-/* The email on the left, the other links pushed right: the footer closes both margins. */
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 32px;
-  font-size: var(--step-small);
-  font-weight: 600;
+  justify-content: center;
+  gap: 8px 40px;
+  font-size: var(--size-small);
+  font-weight: 200;
+  color: var(--ink);
 }
-
-.footer-links a {
-  text-decoration: underline;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
-  transition: text-decoration-thickness var(--t-hover) var(--ease-out);
-}
-
-.footer-links a:first-child {
-  margin-right: auto;
-}
-
-.footer-links a:hover {
-  text-decoration-thickness: 3px;
-}
-
 
 /* Sketch wall: every sketch on one screen, scattered like a sketchbook page.
    Positions are inline percentages of a 100:52 canvas; width capped so the
@@ -640,6 +622,14 @@ img {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .tile-meta,
+  .tile-meta strong,
+  .tile-meta span {
+    transition: none;
+  }
+}
+
 @keyframes hero-open {
   to {
     clip-path: inset(0);
@@ -652,7 +642,6 @@ img {
   }
 }
 
-
 /* Smaller screens */
 
 @media (max-width: 900px) {
@@ -660,33 +649,38 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .about-intro,
-  .about-list,
-  .project-text {
-    grid-template-columns: 220px 1fr;
-    column-gap: 40px;
+  .site-nav {
+    gap: 56px;
   }
 }
 
 @media (max-width: 600px) {
   :root {
-    --margin: 16px;
-    --section: 88px;
+    --section: 80px;
+    --size-head: 26px;
+  }
+
+  .site-header {
+    min-height: 100px;
+    gap: 12px;
+  }
+
+  .wordmark {
+    font-size: 20px;
   }
 
   .site-nav {
-    gap: 24px;
+    gap: 40px;
   }
 
   .hello {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 28px var(--margin) 48px;
+    padding: 72px 30px;
   }
 
   .work {
     grid-template-columns: 1fr;
     gap: 40px;
+    padding-inline: 25px;
   }
 
   .about {
@@ -694,8 +688,7 @@ img {
   }
 
   .about-intro,
-  .about-list,
-  .project-text {
+  .about-list {
     grid-template-columns: 1fr;
     row-gap: 24px;
   }
@@ -714,7 +707,7 @@ img {
 
   .entry {
     grid-column: 1;
-    grid-template-columns: 96px 1fr;
+    grid-template-columns: 100px 1fr;
   }
 
   .about-photos {
@@ -723,12 +716,12 @@ img {
 
   .project-head {
     flex-direction: column-reverse;
-    gap: 20px;
-    margin-top: 20px;
+    gap: 24px;
+    margin-top: 28px;
   }
 
   .project-nav {
-    justify-content: flex-start;
+    justify-content: space-between;
     padding-top: 0;
   }
 
