@@ -1,21 +1,21 @@
 /* Edward Xu — portfolio
    Direction: "The name as a monument" (tasteskill, seed 1257320117), applied as a restyle:
    type, colour and components from the sheet, layout kept.
-   Type: Anton (display, the name and titles) + Work Sans (text). Colour: navy on white,
-   tangerine on the one action, near-black footer carrying the name again. */
+   Type: Anton (display, the name and titles) + Work Sans (text). Colour: black on white,
+   the one action filled in black, a black footer. */
 
 :root {
-  /* colour */
+  /* colour: black on white, no hue */
   --bg: #ffffff;
-  --surface: #f4f4f2;
-  --ink: #1f2b4d;
-  --muted: #5e657a; /* 5.6:1 on white, 5.2:1 on --surface */
-  --accent: #f7941d;
-  --accent-press: #e3820b;
-  --accent-ink: #1f2b4d;
-  --field: #05070a;
+  --surface: #f2f2f2;
+  --ink: #0a0a0a;
+  --muted: #5c5c5c; /* 6.7:1 on white, 6.1:1 on --surface */
+  --accent: #0a0a0a;
+  --accent-press: #333333;
+  --accent-ink: #ffffff;
+  --field: #000000;
   --field-ink: #ffffff;
-  --field-muted: #a9adb8;
+  --field-muted: #a3a3a3;
 
   /* type: five sizes */
   --font-display: "Anton", "Arial Narrow", Impact, sans-serif;
@@ -217,7 +217,7 @@ img {
 }
 
 .tile-media:empty {
-  background: #e3e1dc;
+  background: #e6e6e6;
 }
 
 /* A project still waiting for pictures: its name moves into the empty frame, set in the display face. */
@@ -558,40 +558,6 @@ img {
   color: var(--muted);
 }
 
-/* Next project: a tone step, not a line */
-.project-next {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  margin-top: var(--section);
-  padding: 40px 40px 44px;
-  background: var(--surface);
-  transition: background-color var(--t-hover) var(--ease-out);
-}
-
-.project-next span {
-  font-size: var(--step-small);
-  color: var(--muted);
-}
-
-.project-next strong {
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: var(--step-head);
-  line-height: 0.9;
-  text-transform: uppercase;
-  transition: transform 400ms var(--ease-out);
-}
-
-.project-next:hover {
-  background: #ebebe8;
-}
-
-.project-next:hover strong {
-  transform: translateX(12px);
-}
-
 /* Footer: inverse ground, the contact links */
 
 .site-footer {
@@ -602,6 +568,7 @@ img {
   color: var(--field-ink);
 }
 
+/* The email on the left, the other links pushed right: the footer closes both margins. */
 .footer-links {
   display: flex;
   flex-wrap: wrap;
@@ -615,6 +582,10 @@ img {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.25em;
   transition: text-decoration-thickness var(--t-hover) var(--ease-out);
+}
+
+.footer-links a:first-child {
+  margin-right: auto;
 }
 
 .footer-links a:hover {
@@ -763,10 +734,6 @@ img {
 
   .project-media {
     grid-template-columns: 1fr;
-  }
-
-  .project-next {
-    padding: 28px 20px 32px;
   }
 
   /* Phones: too small to scatter, so stack the sketches in two loose columns. */

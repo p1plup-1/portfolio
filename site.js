@@ -10,7 +10,6 @@
     ".project-head > *",
     ".project-section",
     ".sketch-wall > img",
-    ".project-next",
     ".footer-links",
   ];
   const els = [];
