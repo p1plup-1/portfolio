@@ -1,16 +1,15 @@
 {
  "url": "index.html",
- "at": "2026-12-23T08:48:11.514Z",
+ "at": "2026-12-23T08:58:32.465Z",
  "allow": [],
  "viewports": [
   {
    "width": 1440,
    "height": 900,
    "load": "load",
-   "screens": 3,
+   "screens": 2,
    "filled": [
-    0.63,
-    0.14,
+    0.68,
     0.15
    ],
    "motion": {
@@ -27,14 +26,14 @@
      "h": 900
     },
     "page": {
-     "height": 1842,
-     "screens": 2,
-     "words": 76,
+     "height": 1500,
+     "screens": 1.7,
+     "words": 56,
      "img": 4,
      "video": 0,
      "canvas": 0,
      "svg": 0,
-     "sections": 2,
+     "sections": 1,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 0,
@@ -71,7 +70,7 @@
      "align": "center",
      "position": "center",
      "widthRatio": 0.23,
-     "top": 702,
+     "top": 359,
      "tag": "strong",
      "kind": "heading"
     },
@@ -100,7 +99,7 @@
       "align": "center",
       "position": "left",
       "widthRatio": 0.23,
-      "top": 702,
+      "top": 359,
       "tag": "strong",
       "kind": "statement"
      },
@@ -121,7 +120,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.23,
-      "top": 702,
+      "top": 359,
       "tag": "strong",
       "kind": "heading"
      },
@@ -142,7 +141,7 @@
       "align": "center",
       "position": "right",
       "widthRatio": 0.19,
-      "top": 702,
+      "top": 359,
       "tag": "strong",
       "kind": "statement"
      },
@@ -163,7 +162,7 @@
       "align": "center",
       "position": "left",
       "widthRatio": 0.06,
-      "top": 1051,
+      "top": 708,
       "tag": "strong",
       "kind": "statement"
      }
@@ -195,15 +194,8 @@
      ],
      "sizeCount": 5,
      "notLoaded": [],
-     "body": {
-      "font": "Inter",
-      "size": 18,
-      "leading": 1.5,
-      "weight": 200,
-      "tracking": 0,
-      "contrast": 20.7
-     },
-     "measureChars": 49,
+     "body": null,
+     "measureChars": null,
      "max": {
       "size": 28,
       "vw": 1.9,
@@ -217,8 +209,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.24,
-     "centerShare": 0.9,
+     "upperShare": 0.31,
+     "centerShare": 0.87,
      "smallText": 0
     },
     "eyebrows": [],
@@ -235,19 +227,19 @@
      "textColors": [
       {
        "color": "#727272",
-       "share": 0.34
+       "share": 0.43
       },
       {
        "color": "#ffffff",
-       "share": 0.31
-      },
-      {
-       "color": "#020202",
-       "share": 0.25
+       "share": 0.41
       },
       {
        "color": "#292a2c",
-       "share": 0.1
+       "share": 0.13
+      },
+      {
+       "color": "#020202",
+       "share": 0.03
       }
      ],
      "button": null,
@@ -295,6 +287,10 @@
      {
       "type": "img",
       "ratio": 0.11
+     },
+     {
+      "type": "img",
+      "ratio": 0.11
      }
     ],
     "nav": {
@@ -313,7 +309,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 1842,
+    "pageH": 1500,
     "margins": {
      "left": 20,
      "right": 20
@@ -343,47 +339,32 @@
       "pinned": false
      },
      {
-      "sel": "section.hello",
-      "tag": "section",
+      "sel": "main",
+      "tag": "main",
       "top": 180,
-      "height": 383,
-      "words": 20,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 507,
-      "right": 507,
-      "textLeft": 507,
-      "textRight": 507,
-      "fullBleed": false,
-      "footer": false,
-      "hero": true,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "section#work.work",
-      "tag": "section",
-      "top": 563,
-      "height": 1137,
+      "height": 1177,
       "words": 24,
       "media": 4,
       "middle": 30,
-      "heading": null,
+      "heading": {
+       "text": "Step Stool",
+       "size": 22,
+       "tag": "strong"
+      },
       "left": 20,
       "right": 20,
       "textLeft": 154,
       "textRight": 157,
       "fullBleed": false,
       "footer": false,
-      "hero": false,
-      "continues": true,
+      "hero": true,
+      "continues": false,
       "pinned": false
      },
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 1700,
+      "top": 1357,
       "height": 143,
       "words": 5,
       "media": 0,
@@ -402,8 +383,8 @@
     ],
     "gaps": [
      {
-      "top": 1448,
-      "height": 332
+      "top": 1108,
+      "height": 328
      }
     ],
     "h1s": [
@@ -417,16 +398,16 @@
     "edgeText": [],
     "edges": [],
     "leftBlocks": 0,
-    "bodySize": 18,
+    "bodySize": 16,
     "stage": false,
-    "explains": true,
+    "explains": false,
     "slivers": [],
-    "voidShare": 0.16,
+    "voidShare": 0.09,
     "voidBox": {
-     "x": 0,
-     "y": 120,
-     "w": 480,
-     "h": 420
+     "x": 480,
+     "y": 540,
+     "w": 960,
+     "h": 120
     }
    },
    "app": null,
@@ -436,10 +417,9 @@
    "width": 768,
    "height": 1024,
    "load": "load",
-   "screens": 3,
+   "screens": 2,
    "filled": [
-    0.68,
-    0.14,
+    0.73,
     0.08
    ],
    "motion": {
@@ -456,14 +436,14 @@
      "h": 1024
     },
     "page": {
-     "height": 2191,
-     "screens": 2.1,
-     "words": 76,
+     "height": 1849,
+     "screens": 1.8,
+     "words": 56,
      "img": 4,
      "video": 0,
      "canvas": 0,
      "svg": 0,
-     "sections": 2,
+     "sections": 1,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 0,
@@ -500,7 +480,7 @@
      "align": "center",
      "position": "right",
      "widthRatio": 0.35,
-     "top": 646,
+     "top": 303,
      "tag": "strong",
      "kind": "heading"
     },
@@ -529,7 +509,7 @@
       "align": "center",
       "position": "left",
       "widthRatio": 0.35,
-      "top": 632,
+      "top": 290,
       "tag": "strong",
       "kind": "statement"
      },
@@ -550,7 +530,7 @@
       "align": "center",
       "position": "right",
       "widthRatio": 0.35,
-      "top": 646,
+      "top": 303,
       "tag": "strong",
       "kind": "heading"
      },
@@ -571,7 +551,7 @@
       "align": "center",
       "position": "left",
       "widthRatio": 0.35,
-      "top": 925,
+      "top": 582,
       "tag": "strong",
       "kind": "statement"
      },
@@ -592,7 +572,7 @@
       "align": "center",
       "position": "right",
       "widthRatio": 0.11,
-      "top": 946,
+      "top": 603,
       "tag": "strong",
       "kind": "statement"
      }
@@ -624,15 +604,8 @@
      ],
      "sizeCount": 5,
      "notLoaded": [],
-     "body": {
-      "font": "Inter",
-      "size": 18,
-      "leading": 1.5,
-      "weight": 200,
-      "tracking": 0,
-      "contrast": 20.7
-     },
-     "measureChars": 49,
+     "body": null,
+     "measureChars": null,
      "max": {
       "size": 28,
       "vw": 3.6,
@@ -646,8 +619,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.24,
-     "centerShare": 0.9,
+     "upperShare": 0.31,
+     "centerShare": 0.87,
      "smallText": 0
     },
     "eyebrows": [],
@@ -664,19 +637,19 @@
      "textColors": [
       {
        "color": "#727272",
-       "share": 0.34
+       "share": 0.43
       },
       {
        "color": "#ffffff",
-       "share": 0.31
-      },
-      {
-       "color": "#020202",
-       "share": 0.25
+       "share": 0.41
       },
       {
        "color": "#292a2c",
-       "share": 0.1
+       "share": 0.13
+      },
+      {
+       "color": "#020202",
+       "share": 0.03
       }
      ],
      "button": null,
@@ -723,11 +696,11 @@
      },
      {
       "type": "img",
-      "ratio": 0.08
+      "ratio": 0.11
      },
      {
       "type": "img",
-      "ratio": 0.08
+      "ratio": 0.11
      }
     ],
     "nav": {
@@ -746,7 +719,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 2191,
+    "pageH": 1849,
     "margins": {
      "left": 20,
      "right": 20
@@ -776,29 +749,10 @@
       "pinned": false
      },
      {
-      "sel": "section.hello",
-      "tag": "section",
+      "sel": "main",
+      "tag": "main",
       "top": 180,
-      "height": 383,
-      "words": 20,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 171,
-      "right": 171,
-      "textLeft": 171,
-      "textRight": 171,
-      "fullBleed": false,
-      "footer": false,
-      "hero": true,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "section#work.work",
-      "tag": "section",
-      "top": 563,
-      "height": 1486,
+      "height": 1526,
       "words": 24,
       "media": 4,
       "middle": 30,
@@ -809,14 +763,14 @@
       "textRight": 108,
       "fullBleed": false,
       "footer": false,
-      "hero": false,
-      "continues": true,
+      "hero": true,
+      "continues": false,
       "pinned": false
      },
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 2049,
+      "top": 1706,
       "height": 143,
       "words": 5,
       "media": 0,
@@ -845,9 +799,9 @@
     "edgeText": [],
     "edges": [],
     "leftBlocks": 0,
-    "bodySize": 18,
+    "bodySize": 16,
     "stage": false,
-    "explains": true,
+    "explains": false,
     "slivers": [],
     "voidShare": 0,
     "voidBox": null
@@ -859,12 +813,11 @@
    "width": 390,
    "height": 844,
    "load": "load",
-   "screens": 5,
+   "screens": 4,
    "filled": [
-    0.56,
-    0.76,
-    0.11,
-    0.14,
+    0.86,
+    0.6,
+    0.08,
     0.1
    ],
    "motion": {
@@ -881,14 +834,14 @@
      "h": 844
     },
     "page": {
-     "height": 3390,
-     "screens": 4,
-     "words": 76,
+     "height": 3121,
+     "screens": 3.7,
+     "words": 56,
      "img": 4,
      "video": 0,
      "canvas": 0,
      "svg": 0,
-     "sections": 2,
+     "sections": 1,
      "horizontalOverflow": 0,
      "overflowCulprits": [],
      "uiFragments": 0,
@@ -954,7 +907,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.35,
-      "top": 1856,
+      "top": 1588,
       "tag": "strong",
       "kind": "statement"
      },
@@ -975,7 +928,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.44,
-      "top": 2139,
+      "top": 1870,
       "tag": "strong",
       "kind": "statement"
      },
@@ -996,7 +949,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.27,
-      "top": 2422,
+      "top": 2153,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1017,7 +970,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.4,
-      "top": 2705,
+      "top": 2436,
       "tag": "strong",
       "kind": "statement"
      },
@@ -1038,7 +991,7 @@
       "align": "center",
       "position": "center",
       "widthRatio": 0.42,
-      "top": 2987,
+      "top": 2719,
       "tag": "strong",
       "kind": "statement"
      }
@@ -1063,21 +1016,13 @@
      "familyCount": 1,
      "sizes": [
       15,
-      18,
       20,
       22
      ],
-     "sizeCount": 4,
+     "sizeCount": 3,
      "notLoaded": [],
-     "body": {
-      "font": "Inter",
-      "size": 18,
-      "leading": 1.5,
-      "weight": 200,
-      "tracking": 0,
-      "contrast": 20.7
-     },
-     "measureChars": 37,
+     "body": null,
+     "measureChars": null,
      "max": {
       "size": 22,
       "vw": 5.6,
@@ -1091,8 +1036,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.24,
-     "centerShare": 0.9,
+     "upperShare": 0.31,
+     "centerShare": 0.87,
      "smallText": 0
     },
     "eyebrows": [],
@@ -1109,15 +1054,15 @@
      "textColors": [
       {
        "color": "#020202",
-       "share": 0.56
+       "share": 0.44
       },
       {
        "color": "#727272",
-       "share": 0.34
+       "share": 0.43
       },
       {
        "color": "#292a2c",
-       "share": 0.1
+       "share": 0.13
       }
      ],
      "button": null,
@@ -1160,7 +1105,7 @@
      },
      {
       "type": "img",
-      "ratio": 0.11
+      "ratio": 0.25
      }
     ],
     "nav": {
@@ -1179,38 +1124,19 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 3390,
+    "pageH": 3121,
     "margins": {
      "left": 25,
      "right": 25
     },
     "sections": [
      {
-      "sel": "section.hello",
-      "tag": "section",
+      "sel": "main",
+      "tag": "main",
       "top": 103,
-      "height": 299,
-      "words": 20,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 43,
-      "right": 43,
-      "textLeft": 43,
-      "textRight": 43,
-      "fullBleed": false,
-      "footer": false,
-      "hero": true,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 401,
-      "height": 300,
-      "words": 8,
-      "media": 1,
+      "height": 2846,
+      "words": 45,
+      "media": 4,
       "middle": 0,
       "heading": null,
       "left": 25,
@@ -1220,165 +1146,13 @@
       "fullBleed": false,
       "footer": false,
       "hero": true,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 741,
-      "height": 300,
-      "words": 5,
-      "media": 1,
-      "middle": 0,
-      "heading": null,
-      "left": 25,
-      "right": 25,
-      "textLeft": 92,
-      "textRight": 92,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 1082,
-      "height": 300,
-      "words": 5,
-      "media": 1,
-      "middle": 0,
-      "heading": null,
-      "left": 25,
-      "right": 25,
-      "textLeft": 122,
-      "textRight": 122,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 1422,
-      "height": 300,
-      "words": 3,
-      "media": 1,
-      "middle": 0,
-      "heading": null,
-      "left": 25,
-      "right": 25,
-      "textLeft": 141,
-      "textRight": 141,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 1762,
-      "height": 243,
-      "words": 8,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 98,
-      "right": 98,
-      "textLeft": 98,
-      "textRight": 98,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 2045,
-      "height": 243,
-      "words": 5,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 109,
-      "right": 109,
-      "textLeft": 109,
-      "textRight": 109,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 2328,
-      "height": 243,
-      "words": 3,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 121,
-      "right": 121,
-      "textLeft": 121,
-      "textRight": 121,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 2611,
-      "height": 243,
-      "words": 4,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 116,
-      "right": 116,
-      "textLeft": 116,
-      "textRight": 116,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
-      "pinned": false
-     },
-     {
-      "sel": "a.tile.is-in",
-      "tag": "a",
-      "top": 2894,
-      "height": 243,
-      "words": 4,
-      "media": 0,
-      "middle": 0,
-      "heading": null,
-      "left": 114,
-      "right": 114,
-      "textLeft": 114,
-      "textRight": 114,
-      "fullBleed": false,
-      "footer": false,
-      "hero": false,
-      "continues": true,
+      "continues": false,
       "pinned": false
      },
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 3217,
+      "top": 2948,
       "height": 173,
       "words": 5,
       "media": 0,
@@ -1395,7 +1169,12 @@
       "pinned": false
      }
     ],
-    "gaps": [],
+    "gaps": [
+     {
+      "top": 2772,
+      "height": 256
+     }
+    ],
     "h1s": [
      {
       "text": "EDWARD XU",
@@ -1407,9 +1186,9 @@
     "edgeText": [],
     "edges": [],
     "leftBlocks": 0,
-    "bodySize": 18,
+    "bodySize": 16,
     "stage": false,
-    "explains": true,
+    "explains": false,
     "slivers": [],
     "voidShare": 0,
     "voidBox": null
@@ -1441,7 +1220,7 @@
    "level": "WARN",
    "id": "all-centred",
    "width": 1440,
-   "message": "90% of the text is centre-aligned.",
+   "message": "87% of the text is centre-aligned.",
    "fix": "Centre one moment at most; anchor the rest to a shared left edge.",
    "alsoAt": [
     768,
@@ -1477,6 +1256,17 @@
    ]
   },
   {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 1440,
+   "message": "The h1 is a bare name (\"EDWARD XU\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
    "level": "FAIL",
    "id": "still-page",
    "width": 1440,
@@ -1485,16 +1275,9 @@
   },
   {
    "level": "FAIL",
-   "id": "empty-screens",
-   "width": 1440,
-   "message": "2 of 3 desktop screens are almost empty ground (under 20% of the screen holds text, a picture or a colour field): screens 2, 3.",
-   "fix": "An empty screen is a rest only once per page. Elsewhere it means the section is underbuilt: set its content larger, give it the full information, put it on a colour field, or cut it."
-  },
-  {
-   "level": "FAIL",
    "id": "reduced-hidden",
    "width": 1440,
-   "message": "With reduced motion requested, 6 text block(s) on the first screen stay invisible: \"Modular Power Grid\", \"snap-together outlet and USB modules\", \"Interactive Lighting\", \"sensor-controlled LED lighting\"",
+   "message": "With reduced motion requested, 8 text block(s) on the first screen stay invisible: \"Modular Power Grid\", \"snap-together outlet and USB modules\", \"Interactive Lighting\", \"sensor-controlled LED lighting\"",
    "fix": "Put every hidden starting state inside @media (prefers-reduced-motion: no-preference); the reduced page is the finished page (references/motion.md §8)."
   }
  ],

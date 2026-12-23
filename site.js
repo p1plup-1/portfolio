@@ -3,7 +3,6 @@
 // so without this script, or with reduced motion, everything is simply visible.
 (() => {
   const groups = [
-    ".hello > *",
     ".work > .tile",
     ".about-intro > *",
     ".about-list",

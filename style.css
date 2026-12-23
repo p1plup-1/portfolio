@@ -1,6 +1,6 @@
 /* Edward Xu — portfolio
    Style modelled on heinrichzaunschirm.com: a pale grey header band with the name in thin,
-   spaced capitals and a centred nav; a quiet centred hello; a three-column grid of 7:5 pictures
+   spaced capitals and a centred nav; a three-column grid of 7:5 pictures
    whose titles appear over the picture on hover; heavy black headings over thin body text.
    Their face (Neue Haas Unica) is an Adobe font, so Inter stands in at the same weights. */
 
@@ -78,7 +78,6 @@ strong {
 /* One link treatment: a light grey underline that turns black on hover. */
 .site-nav a,
 .project-nav a,
-.hello-link,
 .footer-links a,
 .entry a,
 .link {
@@ -94,7 +93,6 @@ strong {
 .site-nav a:hover,
 .site-nav a[aria-current="page"],
 .project-nav a:hover,
-.hello-link:hover,
 .footer-links a:hover,
 .entry a:hover,
 .link:hover {
@@ -137,41 +135,13 @@ strong {
   color: var(--muted);
 }
 
-/* Hello: one centred paragraph in the white below the band */
-
-.hello {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 24px;
-  padding: 114px var(--margin);
-  text-align: center;
-}
-
-.hello p {
-  max-width: 440px;
-  font-weight: 200;
-  line-height: 1.5;
-  color: var(--black);
-}
-
-.hello strong {
-  font-weight: 600;
-}
-
-.hello-link {
-  font-size: var(--size-small);
-  font-weight: 200;
-  color: var(--muted);
-}
-
 /* Work grid: three columns of 7:5 pictures, titles over the picture on hover */
 
 .work {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: var(--gap);
-  padding: 0 var(--margin) var(--section);
+  padding: 40px var(--margin) var(--section);
 }
 
 /* The heading stays for screen readers; the grid speaks for itself on screen. */
@@ -673,14 +643,10 @@ strong {
     gap: 40px;
   }
 
-  .hello {
-    padding: 72px 30px;
-  }
-
   .work {
     grid-template-columns: 1fr;
     gap: 40px;
-    padding-inline: 25px;
+    padding: 30px 25px var(--section);
   }
 
   .about {
