@@ -1,6 +1,6 @@
 {
  "url": "index.html",
- "at": "2026-12-23T08:58:32.465Z",
+ "at": "2026-12-24T05:18:39.640Z",
  "allow": [],
  "viewports": [
   {
@@ -9,8 +9,8 @@
    "load": "load",
    "screens": 2,
    "filled": [
-    0.68,
-    0.15
+    0.93,
+    0.73
    ],
    "motion": {
     "elements": 0,
@@ -28,7 +28,7 @@
     "page": {
      "height": 1500,
      "screens": 1.7,
-     "words": 56,
+     "words": 32,
      "img": 4,
      "video": 0,
      "canvas": 0,
@@ -188,11 +188,10 @@
      "sizes": [
       15,
       18,
-      22,
       23,
       28
      ],
-     "sizeCount": 5,
+     "sizeCount": 4,
      "notLoaded": [],
      "body": null,
      "measureChars": null,
@@ -209,8 +208,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.31,
-     "centerShare": 0.87,
+     "upperShare": 0.29,
+     "centerShare": 0.79,
      "smallText": 0
     },
     "eyebrows": [],
@@ -226,20 +225,20 @@
      "sectionBgs": [],
      "textColors": [
       {
-       "color": "#727272",
-       "share": 0.43
-      },
-      {
        "color": "#ffffff",
-       "share": 0.41
+       "share": 0.68
       },
       {
        "color": "#292a2c",
-       "share": 0.13
+       "share": 0.21
       },
       {
        "color": "#020202",
-       "share": 0.03
+       "share": 0.06
+      },
+      {
+       "color": "#727272",
+       "share": 0.05
       }
      ],
      "button": null,
@@ -343,18 +342,14 @@
       "tag": "main",
       "top": 180,
       "height": 1177,
-      "words": 24,
+      "words": 0,
       "media": 4,
       "middle": 30,
-      "heading": {
-       "text": "Step Stool",
-       "size": 22,
-       "tag": "strong"
-      },
+      "heading": null,
       "left": 20,
       "right": 20,
-      "textLeft": 154,
-      "textRight": 157,
+      "textLeft": null,
+      "textRight": null,
       "fullBleed": false,
       "footer": false,
       "hero": true,
@@ -383,8 +378,8 @@
     ],
     "gaps": [
      {
-      "top": 1108,
-      "height": 328
+      "top": 892,
+      "height": 544
      }
     ],
     "h1s": [
@@ -402,12 +397,12 @@
     "stage": false,
     "explains": false,
     "slivers": [],
-    "voidShare": 0.09,
+    "voidShare": 0.27,
     "voidBox": {
      "x": 480,
      "y": 540,
      "w": 960,
-     "h": 120
+     "h": 360
     }
    },
    "app": null,
@@ -419,8 +414,8 @@
    "load": "load",
    "screens": 2,
    "filled": [
-    0.73,
-    0.08
+    0.94,
+    0.55
    ],
    "motion": {
     "elements": 0,
@@ -438,7 +433,7 @@
     "page": {
      "height": 1849,
      "screens": 1.8,
-     "words": 56,
+     "words": 32,
      "img": 4,
      "video": 0,
      "canvas": 0,
@@ -598,11 +593,10 @@
      "sizes": [
       15,
       18,
-      22,
       23,
       28
      ],
-     "sizeCount": 5,
+     "sizeCount": 4,
      "notLoaded": [],
      "body": null,
      "measureChars": null,
@@ -619,8 +613,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.31,
-     "centerShare": 0.87,
+     "upperShare": 0.29,
+     "centerShare": 0.79,
      "smallText": 0
     },
     "eyebrows": [],
@@ -636,20 +630,20 @@
      "sectionBgs": [],
      "textColors": [
       {
-       "color": "#727272",
-       "share": 0.43
-      },
-      {
        "color": "#ffffff",
-       "share": 0.41
+       "share": 0.68
       },
       {
        "color": "#292a2c",
-       "share": 0.13
+       "share": 0.21
       },
       {
        "color": "#020202",
-       "share": 0.03
+       "share": 0.06
+      },
+      {
+       "color": "#727272",
+       "share": 0.05
       }
      ],
      "button": null,
@@ -753,14 +747,14 @@
       "tag": "main",
       "top": 180,
       "height": 1526,
-      "words": 24,
+      "words": 0,
       "media": 4,
       "middle": 30,
       "heading": null,
       "left": 20,
       "right": 20,
-      "textLeft": 79,
-      "textRight": 108,
+      "textLeft": null,
+      "textRight": null,
       "fullBleed": false,
       "footer": false,
       "hero": true,
@@ -787,7 +781,12 @@
       "pinned": false
      }
     ],
-    "gaps": [],
+    "gaps": [
+     {
+      "top": 752,
+      "height": 1032
+     }
+    ],
     "h1s": [
      {
       "text": "EDWARD XU",
@@ -816,9 +815,9 @@
    "screens": 4,
    "filled": [
     0.86,
-    0.6,
-    0.08,
-    0.1
+    0.8,
+    0.7,
+    0.58
    ],
    "motion": {
     "elements": 0,
@@ -836,7 +835,7 @@
     "page": {
      "height": 3121,
      "screens": 3.7,
-     "words": 56,
+     "words": 32,
      "img": 4,
      "video": 0,
      "canvas": 0,
@@ -889,120 +888,14 @@
      "size": 20,
      "font": "Inter"
     },
-    "headings": [
-     {
-      "text": "STEP STOOL",
-      "words": 2,
-      "chars": 10,
-      "lines": 1,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Inter",
-      "weight": 900,
-      "tracking": 0,
-      "leading": 1.5,
-      "upper": true,
-      "italic": false,
-      "mono": false,
-      "align": "center",
-      "position": "center",
-      "widthRatio": 0.35,
-      "top": 1588,
-      "tag": "strong",
-      "kind": "statement"
-     },
-     {
-      "text": "HAND VACUUM",
-      "words": 2,
-      "chars": 11,
-      "lines": 1,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Inter",
-      "weight": 900,
-      "tracking": 0,
-      "leading": 1.5,
-      "upper": true,
-      "italic": false,
-      "mono": false,
-      "align": "center",
-      "position": "center",
-      "widthRatio": 0.44,
-      "top": 1870,
-      "tag": "strong",
-      "kind": "statement"
-     },
-     {
-      "text": "PLANTER",
-      "words": 1,
-      "chars": 7,
-      "lines": 1,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Inter",
-      "weight": 900,
-      "tracking": 0,
-      "leading": 1.5,
-      "upper": true,
-      "italic": false,
-      "mono": false,
-      "align": "center",
-      "position": "center",
-      "widthRatio": 0.27,
-      "top": 2153,
-      "tag": "strong",
-      "kind": "statement"
-     },
-     {
-      "text": "EARBUD CASE",
-      "words": 2,
-      "chars": 11,
-      "lines": 1,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Inter",
-      "weight": 900,
-      "tracking": 0,
-      "leading": 1.5,
-      "upper": true,
-      "italic": false,
-      "mono": false,
-      "align": "center",
-      "position": "center",
-      "widthRatio": 0.4,
-      "top": 2436,
-      "tag": "strong",
-      "kind": "statement"
-     },
-     {
-      "text": "PROJECT NINE",
-      "words": 2,
-      "chars": 12,
-      "lines": 1,
-      "size": 22,
-      "vw": 5.6,
-      "font": "Inter",
-      "weight": 900,
-      "tracking": 0,
-      "leading": 1.5,
-      "upper": true,
-      "italic": false,
-      "mono": false,
-      "align": "center",
-      "position": "center",
-      "widthRatio": 0.42,
-      "top": 2719,
-      "tag": "strong",
-      "kind": "statement"
-     }
-    ],
+    "headings": [],
     "headingSummary": {
-     "count": 5,
-     "maxLines": 1,
+     "count": 0,
+     "maxLines": 0,
      "over2Lines": 0,
-     "statements": 5,
-     "centered": 5,
-     "medianWords": 2,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
      "mixedFontHeadings": 0
     },
     "type": {
@@ -1016,18 +909,17 @@
      "familyCount": 1,
      "sizes": [
       15,
-      20,
-      22
+      20
      ],
-     "sizeCount": 3,
+     "sizeCount": 2,
      "notLoaded": [],
      "body": null,
      "measureChars": null,
      "max": {
-      "size": 22,
-      "vw": 5.6,
+      "size": 20,
+      "vw": 5.1,
       "font": "Inter",
-      "text": "Step Stool"
+      "text": "Edward Xu"
      },
      "monoShare": 0,
      "monoProseShare": 0,
@@ -1036,8 +928,8 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.31,
-     "centerShare": 0.87,
+     "upperShare": 0.29,
+     "centerShare": 0.79,
      "smallText": 0
     },
     "eyebrows": [],
@@ -1054,15 +946,15 @@
      "textColors": [
       {
        "color": "#020202",
-       "share": 0.44
-      },
-      {
-       "color": "#727272",
-       "share": 0.43
+       "share": 0.74
       },
       {
        "color": "#292a2c",
-       "share": 0.13
+       "share": 0.21
+      },
+      {
+       "color": "#727272",
+       "share": 0.05
       }
      ],
      "button": null,
@@ -1135,7 +1027,7 @@
       "tag": "main",
       "top": 103,
       "height": 2846,
-      "words": 45,
+      "words": 21,
       "media": 4,
       "middle": 0,
       "heading": null,
@@ -1171,8 +1063,8 @@
     ],
     "gaps": [
      {
-      "top": 2772,
-      "height": 256
+      "top": 1452,
+      "height": 1576
      }
     ],
     "h1s": [
@@ -1220,11 +1112,10 @@
    "level": "WARN",
    "id": "all-centred",
    "width": 1440,
-   "message": "87% of the text is centre-aligned.",
+   "message": "79% of the text is centre-aligned.",
    "fix": "Centre one moment at most; anchor the rest to a shared left edge.",
    "alsoAt": [
-    768,
-    390
+    768
    ]
   },
   {
@@ -1243,6 +1134,17 @@
    "width": 1440,
    "message": "The sheet dealt Anton and Work Sans, but the page renders Inter.",
    "fix": "Load the dealt face (the link on the sheet) and put it first in font-family. A build that falls back to a default face lands on the default look."
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 1440,
+   "message": "1 stretch(es) of the page hold nothing at all: 544px at 892px (the screen is 900px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing.",
+   "alsoAt": [
+    768,
+    390
+   ]
   },
   {
    "level": "WARN",

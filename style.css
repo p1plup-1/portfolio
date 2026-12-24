@@ -216,29 +216,14 @@ strong {
   transform: none;
 }
 
-/* A project still waiting for pictures shows its name in the empty frame. */
+/* A placeholder for a future project: an empty frame, no title. */
 .tile-media:empty {
   background: var(--empty);
 }
 
-.tile:has(.tile-media:empty) .tile-meta {
-  opacity: 1;
-  color: var(--muted);
-  background: none;
-}
-
-.tile:has(.tile-media:empty) .tile-meta strong,
-.tile:has(.tile-media:empty) .tile-meta span {
-  transform: none;
-}
-
-.tile:has(.tile-media:empty) .tile-meta strong {
-  font-size: 22px;
-}
-
 /* Touch screens have no hover: the title sits under the picture. */
 @media (hover: none) {
-  .tile:not(:has(.tile-media:empty)) .tile-meta {
+  .tile-meta {
     position: static;
     padding: 14px 0 0;
     color: var(--black);
@@ -246,12 +231,12 @@ strong {
     opacity: 1;
   }
 
-  .tile:not(:has(.tile-media:empty)) .tile-meta strong,
-  .tile:not(:has(.tile-media:empty)) .tile-meta span {
+  .tile-meta strong,
+  .tile-meta span {
     transform: none;
   }
 
-  .tile:not(:has(.tile-media:empty)) .tile-meta strong {
+  .tile-meta strong {
     font-size: var(--size-small);
     line-height: 1.4;
   }
