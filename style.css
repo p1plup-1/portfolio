@@ -448,6 +448,35 @@ strong {
   margin-top: var(--section);
 }
 
+/* Text and a picture side by side: the words on the left, the picture filling the right half. */
+.project-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.project-split h2 {
+  font-size: var(--size-head);
+  font-weight: 900;
+  line-height: 1.25;
+}
+
+.project-split p {
+  max-width: 45ch;
+  margin-top: 16px;
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.project-split-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
 /* Placeholder slots take no space until they hold a picture. */
 .project-slot:empty {
   display: none;
@@ -688,6 +717,11 @@ strong {
 
   .project-media {
     grid-template-columns: 1fr;
+  }
+
+  .project-split {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   /* Phones: too small to scatter, so stack the sketches in two loose columns. */
