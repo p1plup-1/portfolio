@@ -1,6 +1,6 @@
 {
  "url": "modular-power-grid.html",
- "at": "2026-12-23T08:49:12.422Z",
+ "at": "2026-12-24T05:38:15.740Z",
  "allow": [],
  "viewports": [
   {
@@ -10,9 +10,9 @@
    "screens": 5,
    "filled": [
     0.72,
-    0.45,
-    0.58,
-    0.58,
+    0.5,
+    0.55,
+    0.49,
     0.58
    ],
    "motion": {
@@ -29,9 +29,9 @@
      "h": 900
     },
     "page": {
-     "height": 4799,
-     "screens": 5.3,
-     "words": 18,
+     "height": 4955,
+     "screens": 5.5,
+     "words": 58,
      "img": 25,
      "video": 0,
      "canvas": 0,
@@ -136,8 +136,15 @@
      ],
      "sizeCount": 3,
      "notLoaded": [],
-     "body": null,
-     "measureChars": null,
+     "body": {
+      "font": "Inter",
+      "size": 20,
+      "leading": 1.55,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 14.4
+     },
+     "measureChars": 60,
      "max": {
       "size": 53,
       "vw": 3.7,
@@ -151,7 +158,7 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.21,
+     "upperShare": 0.08,
      "centerShare": 0,
      "smallText": 0
     },
@@ -179,15 +186,15 @@
      "textColors": [
       {
        "color": "#292a2c",
-       "share": 0.52
+       "share": 0.82
       },
       {
        "color": "#727272",
-       "share": 0.41
+       "share": 0.15
       },
       {
        "color": "#020202",
-       "share": 0.07
+       "share": 0.03
       }
      ],
      "button": null,
@@ -245,7 +252,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 4799,
+    "pageH": 4955,
     "margins": {
      "left": 151,
      "right": 47
@@ -274,10 +281,10 @@
       "sel": "section.project-head",
       "tag": "section",
       "top": 694,
-      "height": 158,
-      "words": 13,
+      "height": 314,
+      "words": 51,
       "media": 0,
-      "middle": 149,
+      "middle": 36,
       "heading": {
        "text": "Modular Power Grid",
        "size": 53,
@@ -296,7 +303,7 @@
      {
       "sel": "section.project-section.project-sketches",
       "tag": "section",
-      "top": 972,
+      "top": 1128,
       "height": 728,
       "words": 0,
       "media": 19,
@@ -315,7 +322,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 1820,
+      "top": 1976,
       "height": 736,
       "words": 0,
       "media": 1,
@@ -334,7 +341,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2676,
+      "top": 2832,
       "height": 540,
       "words": 0,
       "media": 1,
@@ -353,7 +360,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 3336,
+      "top": 3492,
       "height": 540,
       "words": 0,
       "media": 1,
@@ -372,7 +379,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 3996,
+      "top": 4152,
       "height": 540,
       "words": 0,
       "media": 1,
@@ -391,7 +398,7 @@
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 4656,
+      "top": 4812,
       "height": 143,
       "words": 5,
       "media": 0,
@@ -421,19 +428,19 @@
     "edges": [
      {
       "x": 240,
-      "n": 1
+      "n": 2
      }
     ],
-    "leftBlocks": 1,
-    "bodySize": 16,
+    "leftBlocks": 2,
+    "bodySize": 20,
     "stage": false,
     "explains": true,
     "slivers": [],
     "voidShare": 0.06,
     "voidBox": {
-     "x": 780,
+     "x": 840,
      "y": 780,
-     "w": 660,
+     "w": 600,
      "h": 120
     }
    },
@@ -446,8 +453,8 @@
    "load": "load",
    "screens": 4,
    "filled": [
-    0.63,
-    0.66,
+    0.55,
+    0.69,
     0.67,
     0.55
    ],
@@ -465,9 +472,9 @@
      "h": 1024
     },
     "page": {
-     "height": 3662,
-     "screens": 3.6,
-     "words": 18,
+     "height": 3911,
+     "screens": 3.8,
+     "words": 58,
      "img": 25,
      "video": 0,
      "canvas": 0,
@@ -571,8 +578,15 @@
      ],
      "sizeCount": 3,
      "notLoaded": [],
-     "body": null,
-     "measureChars": null,
+     "body": {
+      "font": "Inter",
+      "size": 20,
+      "leading": 1.55,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 14.4
+     },
+     "measureChars": 37,
      "max": {
       "size": 44.3,
       "vw": 5.8,
@@ -586,7 +600,7 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.21,
+     "upperShare": 0.08,
      "centerShare": 0,
      "smallText": 0
     },
@@ -614,15 +628,15 @@
      "textColors": [
       {
        "color": "#292a2c",
-       "share": 0.52
+       "share": 0.82
       },
       {
        "color": "#727272",
-       "share": 0.41
+       "share": 0.15
       },
       {
        "color": "#020202",
-       "share": 0.07
+       "share": 0.03
       }
      ],
      "button": null,
@@ -680,7 +694,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 3662,
+    "pageH": 3911,
     "margins": {
      "left": 20,
      "right": 20
@@ -709,8 +723,8 @@
       "sel": "section.project-head",
       "tag": "section",
       "top": 496,
-      "height": 138,
-      "words": 13,
+      "height": 387,
+      "words": 51,
       "media": 0,
       "middle": 41,
       "heading": {
@@ -731,7 +745,7 @@
      {
       "sel": "section.project-section.project-sketches",
       "tag": "section",
-      "top": 754,
+      "top": 1003,
       "height": 379,
       "words": 0,
       "media": 2,
@@ -750,7 +764,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 1252,
+      "top": 1501,
       "height": 558,
       "words": 0,
       "media": 1,
@@ -769,7 +783,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 1931,
+      "top": 2180,
       "height": 410,
       "words": 0,
       "media": 1,
@@ -788,7 +802,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2460,
+      "top": 2709,
       "height": 410,
       "words": 0,
       "media": 1,
@@ -807,7 +821,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2990,
+      "top": 3239,
       "height": 410,
       "words": 0,
       "media": 1,
@@ -826,7 +840,7 @@
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 3519,
+      "top": 3768,
       "height": 143,
       "words": 5,
       "media": 0,
@@ -856,11 +870,11 @@
     "edges": [
      {
       "x": 20,
-      "n": 1
+      "n": 2
      }
     ],
-    "leftBlocks": 1,
-    "bodySize": 16,
+    "leftBlocks": 2,
+    "bodySize": 20,
     "stage": false,
     "explains": true,
     "slivers": [],
@@ -876,10 +890,10 @@
    "load": "load",
    "screens": 5,
    "filled": [
-    0.73,
-    0.7,
+    0.77,
+    0.52,
+    0.55,
     0.79,
-    0.61,
     0.6
    ],
    "motion": {
@@ -896,9 +910,9 @@
      "h": 844
     },
     "page": {
-     "height": 3631,
-     "screens": 4.3,
-     "words": 18,
+     "height": 3880,
+     "screens": 4.6,
+     "words": 58,
      "img": 25,
      "video": 0,
      "canvas": 0,
@@ -1003,8 +1017,15 @@
      ],
      "sizeCount": 3,
      "notLoaded": [],
-     "body": null,
-     "measureChars": null,
+     "body": {
+      "font": "Inter",
+      "size": 20,
+      "leading": 1.55,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 14.4
+     },
+     "measureChars": 35,
      "max": {
       "size": 38.2,
       "vw": 9.8,
@@ -1018,7 +1039,7 @@
      "microLabels": 0,
      "microLabelShare": 0,
      "microSamples": [],
-     "upperShare": 0.21,
+     "upperShare": 0.08,
      "centerShare": 0,
      "smallText": 0
     },
@@ -1046,15 +1067,15 @@
      "textColors": [
       {
        "color": "#292a2c",
-       "share": 0.52
+       "share": 0.82
       },
       {
        "color": "#727272",
-       "share": 0.41
+       "share": 0.15
       },
       {
        "color": "#020202",
-       "share": 0.07
+       "share": 0.03
       }
      ],
      "button": null,
@@ -1094,10 +1115,6 @@
      {
       "type": "img",
       "ratio": 0.38
-     },
-     {
-      "type": "img",
-      "ratio": 0.11
      }
     ],
     "nav": {
@@ -1116,7 +1133,7 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 3631,
+    "pageH": 3880,
     "margins": {
      "left": 20,
      "right": 20
@@ -1145,8 +1162,8 @@
       "sel": "section.project-head",
       "tag": "section",
       "top": 348,
-      "height": 200,
-      "words": 13,
+      "height": 449,
+      "words": 51,
       "media": 0,
       "middle": 0,
       "heading": {
@@ -1167,7 +1184,7 @@
      {
       "sel": "section.project-section.project-sketches",
       "tag": "section",
-      "top": 628,
+      "top": 877,
       "height": 1571,
       "words": 0,
       "media": 7,
@@ -1186,7 +1203,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2279,
+      "top": 2528,
       "height": 268,
       "words": 0,
       "media": 1,
@@ -1205,7 +1222,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2628,
+      "top": 2877,
       "height": 197,
       "words": 0,
       "media": 1,
@@ -1224,7 +1241,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 2905,
+      "top": 3154,
       "height": 197,
       "words": 0,
       "media": 1,
@@ -1243,7 +1260,7 @@
      {
       "sel": "section.project-section.is-in",
       "tag": "section",
-      "top": 3182,
+      "top": 3431,
       "height": 197,
       "words": 0,
       "media": 1,
@@ -1262,7 +1279,7 @@
      {
       "sel": "footer.site-footer",
       "tag": "footer",
-      "top": 3458,
+      "top": 3707,
       "height": 173,
       "words": 5,
       "media": 0,
@@ -1292,11 +1309,11 @@
     "edges": [
      {
       "x": 20,
-      "n": 1
+      "n": 2
      }
     ],
-    "leftBlocks": 1,
-    "bodySize": 16,
+    "leftBlocks": 2,
+    "bodySize": 20,
     "stage": false,
     "explains": true,
     "slivers": [],

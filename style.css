@@ -412,6 +412,16 @@ strong {
   color: var(--muted);
 }
 
+/* Opening paragraph: running text at the lead size, in full ink, at a readable measure. */
+.project-intro {
+  max-width: 60ch;
+  margin-top: 32px;
+  font-size: var(--size-sub);
+  font-weight: 300;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
 /* Wayfinding on project pages: the name and the three destinations, in the header's style. */
 .project-nav {
   display: flex;
