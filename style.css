@@ -590,6 +590,22 @@ strong {
   height: auto;
 }
 
+/* A heading inside a wider-than-column section stays on the column. */
+.project-bleed > .project-text,
+.project-sketches > .project-text {
+  width: min(100% - 2 * var(--margin), var(--column) - 2 * var(--margin));
+  margin-inline: auto;
+}
+
+.project-sketches > .project-text {
+  width: min(100%, var(--column) - 2 * var(--margin));
+}
+
+.project-bleed > .project-text + img,
+.project-sketches > .project-text + .sketch-wall {
+  margin-top: 40px;
+}
+
 /* Diagrams and drawings: shown whole, never cropped. */
 .project-figure {
   margin-top: 40px;
