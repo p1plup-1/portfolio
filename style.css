@@ -11,7 +11,6 @@
   --black: #020202;
   --ink: #292a2c;
   --muted: #727272;
-  --empty: #ededed;
   --line: #e2e2e2;
   --veil: rgba(41, 42, 44, 0.45);
 
@@ -254,28 +253,9 @@ strong {
   align-items: start;
 }
 
-.about-portrait {
-  width: min(100%, 453px);
-  aspect-ratio: 1;
-  margin-top: 20px;
-  background: var(--band);
-}
-
-.about-portrait:empty {
-  background: var(--empty);
-  display: flex;
-  align-items: flex-end;
-  padding: 20px;
-}
-
-.about-portrait:empty::after {
-  content: "Portrait coming";
-  font-size: var(--size-small);
-  font-weight: 200;
-  color: var(--muted);
-}
-
+/* The intro sits in the right column, lined up with the lists below. */
 .about-text {
+  grid-column: 2;
   max-width: 450px;
 }
 
@@ -407,6 +387,14 @@ strong {
   color: var(--muted);
 }
 
+/* Project facts under the lede: type of project, year, tools. */
+.project-meta {
+  margin-top: 14px;
+  font-size: var(--size-small);
+  font-weight: 300;
+  color: var(--muted);
+}
+
 /* Opening paragraph: running text at the lead size, in full ink, at a readable measure. */
 .project-intro {
   max-width: 60ch;
@@ -470,6 +458,12 @@ strong {
   width: 100%;
   aspect-ratio: 3 / 2;
   object-fit: cover;
+}
+
+/* Drawings in a split are shown whole, at their own shape. */
+.project-split-media .project-split-whole {
+  aspect-ratio: auto;
+  height: auto;
 }
 
 /* A portrait video in a split: a narrow column, shown whole at its own 9:16 shape. */
@@ -549,6 +543,15 @@ strong {
 
 .project-slot-portrait {
   aspect-ratio: 9 / 16;
+}
+
+/* A 16:9 render beside a square close-up, sized so both stand the same height. */
+.project-media-render {
+  grid-template-columns: 16fr 9fr;
+}
+
+.project-media-render .project-slot:first-child {
+  aspect-ratio: 16 / 9;
 }
 
 /* Two short questions side by side, each a heading over a few lines. */
@@ -775,8 +778,8 @@ strong {
     row-gap: 24px;
   }
 
-  .about-portrait:empty {
-    display: none;
+  .about-text {
+    grid-column: 1;
   }
 
   .about-list {
