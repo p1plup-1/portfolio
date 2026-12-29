@@ -216,11 +216,6 @@ strong {
   transform: none;
 }
 
-/* A placeholder for a future project: an empty frame, no title. */
-.tile-media:empty {
-  background: var(--empty);
-}
-
 /* Touch screens have no hover: the title sits under the picture. */
 @media (hover: none) {
   .tile-meta {
