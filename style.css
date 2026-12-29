@@ -472,7 +472,11 @@ strong {
   object-fit: cover;
 }
 
-/* A portrait video in a split: shown whole at its own 9:16 shape. */
+/* A portrait video in a split: a narrow column, shown whole at its own 9:16 shape. */
+.project-split-video {
+  grid-template-columns: 1fr 340px;
+}
+
 .project-split-media video {
   display: block;
   width: 100%;
@@ -544,7 +548,7 @@ strong {
 }
 
 .project-slot-portrait {
-  aspect-ratio: 2 / 3;
+  aspect-ratio: 9 / 16;
 }
 
 /* Two short questions side by side, each a heading over a few lines. */
