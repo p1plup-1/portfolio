@@ -38,3 +38,13 @@
   );
   els.forEach((el) => io.observe(el));
 })();
+
+// Autoplaying videos: with reduced motion they stay still and get play controls instead.
+(() => {
+  if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.querySelectorAll("video[autoplay]").forEach((v) => {
+    v.removeAttribute("autoplay");
+    v.pause();
+    v.controls = true;
+  });
+})();

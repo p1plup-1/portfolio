@@ -7,7 +7,7 @@
     <title>Interactive Lighting – Edward Xu</title>
     <meta
       name="description"
-      content="Interactive Lighting by Edward Xu: sensor-controlled LED lighting."
+      content="Interactive Lighting by Edward Xu: Turn, a kinetic light whose servo-driven vanes move toward the people around it."
     />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,7 +34,13 @@
       <section class="project-head">
         <div>
           <h1>Interactive Lighting</h1>
-          <p class="project-lede">Sensor-controlled LED lighting on a custom PCB</p>
+          <p class="project-lede">Turn, a kinetic light that moves toward people</p>
+          <p class="project-intro">
+            Turn is a kinetic light where the interaction becomes physical. Four
+            multizone sensors track where people are around the fixture, and four
+            servo-driven, hinged sheet-metal vanes open, close or angle toward
+            them, shaping and directing the light.
+          </p>
         </div>
         <nav class="project-nav" aria-label="Main">
           <a class="project-nav-name" href="index.html">Edward Xu</a>
@@ -44,37 +50,75 @@
         </nav>
       </section>
 
-      <!-- Empty slots stay hidden: put <img src="..." alt=""> inside a .project-slot
-           to show it (or delete slots you don't need). -->
-
-      <section class="project-section">
-        <div class="project-media">
-          <div class="project-slot"></div>
-          <div class="project-slot"></div>
+      <section class="project-section project-facts">
+        <div>
+          <h2>Presence as movement</h2>
+          <p>
+            Where the first outcome showed presence through brightness, Turn shows
+            it through movement. The light behaves more like the infrastructure in
+            my observations, where interaction is visible in form and posture.
+          </p>
+        </div>
+        <div>
+          <h2>Observations</h2>
+          <p>
+            Turn builds on the &lsquo;lean / sit / shelter&rsquo; observations,
+            where objects physically take on a person&rsquo;s presence. It applies
+            that logic to light: the fixture reacts the way a scaffold visibly bears
+            weight. It also draws on kinetic precedents like Studio Drift&rsquo;s
+            <i>Shylight</i>.
+          </p>
         </div>
       </section>
 
       <section class="project-section">
+        <div class="project-text">
+          <h2>The board</h2>
+          <p>
+            A custom circuit board, designed in KiCad, built around an ESP32. It has
+            connectors for the four multizone sensors, headers for the four servos,
+            a 3.3&nbsp;V regulator and a switched 5&nbsp;V input.
+          </p>
+        </div>
         <div class="project-media">
-          <div class="project-slot"></div>
-          <div class="project-slot"></div>
+          <div class="project-slot project-slot-square">
+            <img src="images/interactive-lighting/layout.png" alt="KiCad layout of the board: a NodeMCU-32S in the centre, four five-pin sensor connectors down the left, four three-pin servo headers on the right, and the 5 V input and switch along the bottom" loading="lazy" />
+          </div>
+          <div class="project-slot project-slot-square">
+            <img src="images/interactive-lighting/board.jpg" alt="The assembled green circuit board with the ESP32 module, capacitors, voltage regulator and headers soldered in place" loading="lazy" />
+          </div>
         </div>
       </section>
 
       <section class="project-section">
-        <figure class="project-figure">
-          <img
-            src="images/interactive-lighting-pcb.png"
-            alt="KiCad PCB layout labelled light v1: an ESP32 board on the right, six sensor headers along the top and bottom edges, and six MOSFET LED channels across the middle"
-          />
-          <figcaption>PCB layout</figcaption>
-        </figure>
-        <figure class="project-figure">
-          <img
-            src="images/interactive-lighting-schematic.png"
-            alt="KiCad schematic: barrel jack power input, six MOSFET-switched LED outputs and six sensor connectors wired to a NodeMCU-32S"
-          />
-          <figcaption>Schematic</figcaption>
+        <div class="project-text">
+          <h2>Turn</h2>
+          <p>Hinged sheet-metal vanes around an LED strip, on a base of concrete blocks.</p>
+        </div>
+        <div class="project-media">
+          <div class="project-slot project-slot-portrait">
+            <img src="images/interactive-lighting/turn-side.jpg" alt="Turn on display: curved steel vanes partly open around a lit vertical LED strip, on a steel base resting on concrete blocks" loading="lazy" />
+          </div>
+          <div class="project-slot project-slot-portrait">
+            <img src="images/interactive-lighting/turn-front.jpg" alt="Turn from the front, one vane angled open to show the LED strip and the sensors on the rim of the base" loading="lazy" />
+          </div>
+        </div>
+      </section>
+      <section class="project-section project-split">
+        <div class="project-split-text">
+          <h2>In motion</h2>
+          <p>The vanes open, close and turn as people move around the fixture.</p>
+        </div>
+        <figure class="project-split-media">
+          <video
+            src="images/interactive-lighting/turn-motion.mp4"
+            poster="images/interactive-lighting/turn-motion-poster.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Video of Turn on display: its steel vanes swing open and closed around the lit LED strip as the camera moves around it"
+          ></video>
         </figure>
       </section>
     </main>

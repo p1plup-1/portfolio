@@ -472,6 +472,15 @@ strong {
   object-fit: cover;
 }
 
+/* A portrait video in a split: shown whole at its own 9:16 shape. */
+.project-split-media video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  background: var(--band);
+}
+
 /* Placeholder slots take no space until they hold a picture. */
 .project-slot:empty {
   display: none;
@@ -532,6 +541,10 @@ strong {
 
 .project-slot-square {
   aspect-ratio: 1;
+}
+
+.project-slot-portrait {
+  aspect-ratio: 2 / 3;
 }
 
 /* Two short questions side by side, each a heading over a few lines. */
